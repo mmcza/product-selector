@@ -1,0 +1,14 @@
+[
+    {
+        "groupName": "Basic Information",
+        "columns": ["Type", "Size", "Color", "Taste"]
+    },
+    {
+        "groupName": "Vitamins",
+        "columns": ["Vit_A", "Vit_B6", "Vit_C", "Vit_E", "Vit_K"]
+    },
+    {
+        "groupName": "Minerals",
+        "columns": ["Calcium", "Iron", "Magnesium", "Potassium", "Zinc"]
+    }
+]

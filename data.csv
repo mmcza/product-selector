@@ -1,0 +1,16 @@
+Product_code,Link,Type,Size,Color,Taste,Vit_A,Vit_B6,Vit_C,Vit_E,Vit_K,Calcium,Iron,Magnesium,Potassium,Zinc
+Apple (Gala),https://en.wikipedia.org/wiki/Gala_(apple),Fruit,Medium,Red,Sweet,NO,NO,YES,NO,NO,NO,NO,NO,YES,NO
+Banana,https://en.wikipedia.org/wiki/Banana,Fruit,Medium,Yellow,Sweet,NO,YES,YES,NO,NO,NO,NO,YES,YES,NO
+Spinach,https://en.wikipedia.org/wiki/Spinach,Vegetable,Small,Green,Bitter,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES
+Carrot,https://en.wikipedia.org/wiki/Carrot,Vegetable,Medium,Orange,Crunchy,YES,YES,YES,NO,YES,YES,NO,NO,YES,NO
+Lemon,https://en.wikipedia.org/wiki/Lemon,Fruit,Small,Yellow,Sour,NO,NO,YES,NO,NO,YES,NO,NO,NO,NO
+Watermelon,https://en.wikipedia.org/wiki/Watermelon,Fruit,Large,Green,Sweet,YES,NO,YES,NO,NO,NO,NO,YES,YES,NO
+Blueberry,https://en.wikipedia.org/wiki/Blueberry,Fruit,Tiny,Blue,Sweet,NO,NO,YES,NO,YES,NO,NO,NO,NO,NO
+Broccoli,https://en.wikipedia.org/wiki/Broccoli,Vegetable,Medium,Green,Earthy,YES,YES,YES,NO,YES,YES,YES,YES,YES,YES
+Tomato,https://en.wikipedia.org/wiki/Tomato,Fruit,Small,Red,Umami,YES,NO,YES,NO,YES,NO,NO,NO,YES,NO
+Kale,https://en.wikipedia.org/wiki/Kale,Vegetable,Medium,Green,Bitter,YES,YES,YES,YES,YES,YES,YES,YES,YES,NO
+Strawberry,https://en.wikipedia.org/wiki/Strawberry,Fruit,Small,Red,Sweet,NO,NO,YES,NO,NO,NO,YES,YES,YES,NO
+Sweet Potato,https://en.wikipedia.org/wiki/Sweet_potato,Vegetable,Medium,Orange,Sweet,YES,YES,YES,NO,NO,YES,NO,YES,YES,NO
+Grapefruit,https://en.wikipedia.org/wiki/Grapefruit,Fruit,Large,Orange,Sour,YES,NO,YES,NO,NO,NO,NO,NO,YES,NO
+Almond,https://en.wikipedia.org/wiki/Almond,Nut,Tiny,Brown,Nutty,NO,NO,NO,YES,NO,YES,YES,YES,YES,YES
+Pumpkin,https://en.wikipedia.org/wiki/Pumpkin,Vegetable,Large,Orange,Earthy,YES,NO,YES,YES,NO,YES,YES,YES,YES,NO
