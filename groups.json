@@ -1,0 +1,73 @@
+{
+  "RESULTS": [
+    "Selected device",
+    "Link"
+  ],
+  "INPUTS/OUTPUTS": [
+    "Digital inputs",
+    "Analogue/digital inputs",
+    "Analogue outputs",
+    "Relay outputs",
+    "Triac outputs"
+  ],
+  "POWER SUPPLY": [
+    "Supply"
+  ],
+  "EXTRA SENSORS": [
+    "Additional measurement"
+  ],
+  "CONTROL EXTENSION": [
+    "Control Extension"
+  ],
+  "COMMS PROTOCOL": [
+    "communication"
+  ],
+  "SCHEDULE": [
+    "weekly schedule"
+  ],
+  "FOR APARTMENT": [
+    "Apartment version",
+    "Consumption data screen"
+  ],
+  "USER INTERFACE": [
+    "User interface HMI"
+  ],
+  "APPEARANCE": [
+    "Colour"
+  ],
+  "APPLICATION": [
+    "4-pipe fan coil unit control",
+    "2-pipe fan coil unit control",
+    "Heating or Cooling",
+    "Heating and Cooling",
+    "Floor heating",
+    "Floor heating/cooling",
+    "Chilled Beam",
+    "Heating radiator control"
+  ],
+  "CONTROLS": [
+    "6-way valve control",
+    "On/Off thermostat mode",
+    "Thermal actuator",
+    "3-point actuator",
+    "0...10V actuator",
+    "On/Off actuator",
+    "Control Stages",
+    "Control Modes",
+    "230V 3-speed fan control",
+    "3-speed fan control with FCRY 3",
+    "EC Fan",
+    "VAV Control",
+    "Change-over functionality",
+    "CO2 based ventilation control",
+    "Lighting control on/off",
+    "Key card input",
+    "Door/Window switch input",
+    "Condensation switch input",
+    "Condensation sensor input",
+    "Occupancy input (PIR)",
+    "Occupancy button (MIH Occupancy)",
+    "External temperature sensor input",
+    "Temperature transmitter input"
+  ]
+}
