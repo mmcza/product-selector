@@ -12,3 +12,7 @@ Both behave identically. They differ only in the control used for a parameter:
 |---|---| --- |
 | `index.html` | Buttons for parameters with 8 or fewer values, dropdown beyond that | https://mmcza.github.io/product-selector/ |
 | `index-dropdowns.html` | Dropdown for every parameter, no exceptions | https://mmcza.github.io/product-selector/index-dropdowns.html |
+
+## Credits
+
+Product data in `products.csv` is Produal's and is used with Produal's permission. The fonts are IBM Plex, © IBM Corp., self-hosted from `fonts/` under the SIL Open Font License 1.1 (see `fonts/OFL.txt`).
